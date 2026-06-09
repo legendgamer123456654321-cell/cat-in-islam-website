@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why You Should Get a Cat in Islam</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Why You Should Get a Cat in Islam</h1>
+      <p>Beautiful, kind, and blessed companions with roots in the Prophet ﷺ's love for cats.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro reveal">
+      <h2>Islamic Compassion and Cats</h2>
+      <p>
+        In Islam, cats are loved and respected. The Prophet Muhammad ﷺ showed mercy to cats and taught Muslims to care for all animals.
+        Owning a cat can bring blessing, comfort, and good manners into a Muslim home.
+      </p>
+    </section>
+
+    <section class="benefits reveal">
+      <h2>Benefits of Having a Cat</h2>
+      <div class="grid">
+        <article class="reveal">
+          <h3>1. Sunnah of Mercy</h3>
+          <p>
+            The Prophet ﷺ was gentle with cats. One famous story speaks of Muezza, the cat who slept on his robe. This teaches us kindness to animals.
+          </p>
+        </article>
+        <article class="reveal">
+          <h3>2. Emotional Comfort</h3>
+          <p>
+            Cats offer calm, reduce stress, and create a peaceful home environment. Their presence reminds us of Allah's creation and mercy.
+          </p>
+        </article>
+        <article class="reveal">
+          <h3>3. Clean and Blessing-Friendly</h3>
+          <p>
+            Cats are naturally clean. In Islam, water used by a cat for drinking is still pure, and caring for cleanliness is part of daily worship.
+          </p>
+        </article>
+        <article class="reveal">
+          <h3>4. Responsibility and Care</h3>
+          <p>
+            Taking care of a cat teaches responsibility, compassion, and the value of protecting the weak — all qualities praised in Islam.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="stories reveal">
+      <h2>Prophetic Stories</h2>
+      <p>
+        One hadith says the Prophet ﷺ cut off part of his robe rather than disturb a sleeping cat. Another teaches that kindness to animals brings reward from Allah.
+      </p>
+      <p>
+        These stories inspire Muslim families to welcome cats as beloved companions and to treat them with care and respect.
+      </p>
+    </section>
+
+    <section class="practical reveal">
+      <h2>Practical Tips for Cat Owners</h2>
+      <ul>
+        <li>Choose a healthy cat and keep its living area clean.</li>
+        <li>Feed your cat well and give it fresh water daily.</li>
+        <li>Provide gentle affection and safe space for rest.</li>
+        <li>Remember that caring for pets is part of good character in Islam.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="reveal">
+    <p>May your home be blessed with compassion, peace, and the gentle presence of a cat.</p>
+  </footer>
+
+  <script>
+    const revealItems = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('reveal-active');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.15,
+      rootMargin: '0px 0px -10% 0px'
+    });
+
+    revealItems.forEach(item => revealObserver.observe(item));
+  </script>
+</body>
+</html>
